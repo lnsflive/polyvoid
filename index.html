@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141718" />
+    <title>PolyVoid</title>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <a href="./" class="wordmark"><span class="mark" aria-hidden="true">◈</span> PolyVoid</a>
+        <button id="sound" class="quiet" type="button" aria-pressed="false" aria-label="Sound">
+          Sound <span id="sound-value">off</span>
+        </button>
+      </header>
+
+      <div class="layout">
+        <section class="briefing" aria-labelledby="title">
+          <h1 id="title">POLYVOID<span>.</span></h1>
+          <p class="intro">Rotate the tunnel to line up each gap. Pick up signal cores. See how far you can drop.</p>
+
+          <dl class="legend">
+            <div><dt><i class="diamond" aria-hidden="true"></i> Signal core</dt><dd>+5 score</dd></div>
+            <div><dt><i class="barrier" aria-hidden="true"></i> Barrier</dt><dd>−1 shield</dd></div>
+          </dl>
+
+          <p class="record">PERSONAL BEST <strong id="best">000</strong></p>
+        </section>
+
+        <section class="console" aria-label="Flight simulator">
+          <div class="hud">
+            <div><span>SCORE</span><strong id="score">000</strong></div>
+            <div><span>SHIELDS</span><strong id="shields" aria-label="3 of 3 shields"><i></i><i></i><i></i></strong></div>
+            <div><span>SPEED</span><strong id="speed">1.00×</strong></div>
+          </div>
+
+          <div class="viewport" id="viewport" data-state="ready">
+            <canvas id="flight" aria-label="3D tunnel and rotating PolyVoid player"></canvas>
+            <div class="scanlines" aria-hidden="true"></div>
+            <div class="flash" aria-hidden="true"></div>
+            <div class="overlay" id="overlay">
+              <p id="message" role="status"></p>
+              <button type="button" id="action">LAUNCH <span aria-hidden="true">↗</span></button>
+              <div class="run-options" id="run-options" role="group" aria-label="Run options" hidden>
+                <button type="button" id="restart" class="quiet">Restart</button>
+                <button type="button" id="home" class="quiet">Home</button>
+              </div>
+              <small id="shortcut">SPACE TO LAUNCH</small>
+            </div>
+            <p id="announcement" class="sr-only" role="status"></p>
+          </div>
+
+          <footer class="controls">
+            <div class="steering">
+              <button type="button" id="left" aria-label="Rotate left" disabled>←</button>
+              <button type="button" id="right" aria-label="Rotate right" disabled>→</button>
+              <span>Rotate</span>
+            </div>
+            <button type="button" id="pause" class="quiet" disabled>Pause <kbd>Esc</kbd></button>
+          </footer>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
