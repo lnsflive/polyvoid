@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="docs/cover-art/polyvoid-original.webp"><img src="docs/cover-art/polyvoid-original.webp" width="320" alt="Cover artwork from the original PolyVoid release"></a>
+  <a href="docs/cover-art/polyvoid-cover.png"><img src="docs/cover-art/polyvoid-cover.png" width="320" alt="PolyVoid lettering over a teal tunnel and copper shutters"></a>
 </p>
 
 <h1 align="center">PolyVoid</h1>
