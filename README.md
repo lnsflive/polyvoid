@@ -10,12 +10,25 @@
 
 ## Index
 
+- [Screenshots](#screenshots)
 - [Overview](#overview)
 - [Features](#features)
 - [Tools and environment](#tools-and-environment)
 - [Process](#process)
 - [Run locally](#run-locally)
 - [Verification](#verification)
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><a href="docs/screenshots/desktop.png"><img src="docs/readme/screenshots/desktop.png" width="240" alt="Desktop launch screen with the tunnel and steering controls"></a></td>
+    <td><a href="docs/screenshots/flight.png"><img src="docs/readme/screenshots/flight.png" width="240" alt="In flight with two shields and a flame trail after the first hit"></a></td>
+    <td><a href="docs/screenshots/phone.png"><img src="docs/readme/screenshots/phone.png" width="240" alt="Phone launch screen with on-screen steering buttons"></a></td>
+  </tr>
+</table>
+
+Open any screenshot for the full-resolution capture.
 
 ## Overview
 
